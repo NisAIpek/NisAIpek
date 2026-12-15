@@ -1,21 +1,282 @@
-# 💫 About Me:
-First-year Artificial Intelligence Engineering student learning the fundamentals of programming, Python, and workflow automation. I spend my time building small tools, experimenting with AI agents, and turning rough ideas into working projects. Always open to collaborating on practical builds or improving how I write and structure code. Tech stack ->
-Technologies on my roadmap that I’m excited to dive into next!!
+<div align="center">
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=NisAIpek&theme=neon&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=NisAIpek&theme=neon&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=NisAIpek&theme=neon&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<!---->
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=NisAIpek&theme=neon&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=NisAIpek&limit=5&theme=neon&combine_all_yearly_contributions=true)
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=20&pause=1100&color=C59BFF&center=true&vCenter=true&width=850&height=70&lines=Hi!+I'm+nisaipek+%F0%9F%91%8B" width="100%" alt="Animated introduction with four rotating messages" />
+
+<br/>
+
+<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://github.com/nisaipek"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
+<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=nisaipek&label=PROFILE+VIEWS&color=C59BFF&style=flat-square" alt="Profile views" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=NisAIpek&icon=0&color=10)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 01. whoami
+
+```typescript
+const Cres = {
+  github: "@nisaipek",
+  role: "✏️ your role",
+  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
+  currently: "✏️ your currently",
+  interests: [
+    "Consumer Technology",
+    "AI & Creative Technology",
+    "3D Wearable Fashion",
+    "Onchain Products",
+    "Neurotechnology"
+  ],
+  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
+  philosophy: "Make useful things, then make them fun and fundable."
+};
+```
+
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+<em>✏️ A sentence about you and what you do.</em>
+
+> nobody owns a fox.
+
+---
+
+## 02. tech & tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,bash,git,github,vscode&perline=8&theme=dark" alt="Development tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/TypeScript-07050C?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-A66CCD?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Move-C59BFF?style=flat-square&logoColor=07050C" alt="Move" />
+<img src="https://img.shields.io/badge/HTML-07050C?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-A66CCD?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/Shell-C59BFF?style=flat-square&logo=gnubash&logoColor=07050C" alt="Shell" />
+<img src="https://img.shields.io/badge/SQL-07050C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+
+<br/><br/>
+
+<em>✏️ The tools you reach for, in a sentence.</em>
+
+</div>
+
+---
+
+## 03. things i've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### claude-cursor-tips-for-creatives
+
+<em>✏️ Say this in your own words.</em>
+
+No terminal required.
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/nisaipek?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### token-slayer
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/nisaipek?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### qonnek
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<a href="https://github.com/nisaipek?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### STTH-buildathon
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<em>✏️ What you built and why it matters.</em>
+
+<a href="https://github.com/nisaipek?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+
+<br/>
+
+**willow**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/nisaipek?tab=repositories)
+
+**Wal-site**
+
+<em>✏️ What you built and why it matters.</em>
+
+[Explore repository](https://github.com/nisaipek?tab=repositories)
+
+</details>
+
+---
+
+## 04. currently building
+
+<div align="center">
+
+### YAPPA
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
+
+<br/><br/>
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+</a>
+
+</div>
+
+---
+
+## 05. github activity
+
+<div align="center">
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nisaipek"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=nisaipek&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stats?username=nisaipek&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=nisaipek&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stack?username=nisaipek&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
+</picture>
+
+<br/><br/>
+
+<h3>MEWTU CONTRIBUTION TRAIL</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=nisaipek&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=nisaipek&theme=github-dark&mode=dark" />
+  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=nisaipek&theme=github-dark&mode=dark" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=nisaipek&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
+  <img src="https://streak-stats.demolab.com?user=nisaipek&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+</picture>
+
+</div>
+
+---
+
+## 06. beyond github
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<em>✏️ Say this in your own words.</em>
+
+<div align="center">
+
+<a href="https://heyyappa.com">
+<img src="https://img.shields.io/badge/YAPPA-07050C?style=for-the-badge" />
+</a>
+<a href="https://junohauz.xyz">
+<img src="https://img.shields.io/badge/JUNOHAUZ-A66CCD?style=for-the-badge" />
+</a>
+<a href="https://luma.com/user/mews">
+<img src="https://img.shields.io/badge/EVENTS-C59BFF?style=for-the-badge" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 07. let's make something useful
+
+<em>✏️ Say this in your own words.</em>
+<em>✏️ Say this in your own words.</em>
+
+<br/>
+
+<!---->
+
+<br/>
+
+<a href="https://github.com/nisaipek">GitHub</a> · <a href="https://x.com/your-handle">X</a>
+
+<br/><br/>
+
+<em>✏️ Say this in your own words.</em>
+
+<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07050C,50:3D0F3F,100:C59BFF" width="100%" alt="Footer" />
+
+</div>
+
+<p align="center"><sub>Cres · <a href="https://www.gitskins.com/readme-generator?template=community-not-your-average-readme-40hi">Not Your Average README</a> template by <a href="https://www.gitskins.com/creators/baddiecodes">@baddiecodes</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nisaipek">GitSkins</a></sub></p>
